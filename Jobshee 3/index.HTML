@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="trilestari" content="width=device-width, initial-scale=1.0">
+    <title>CV online Trilestari</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- header profil-->
+        <header class="cv-header">
+            <h1>Trilestari</h1>
+            <p>junior web developer| siswa smk strada jakarta utara</p>
+        </header>
+
+        <!--kartu identitas diri (card info)-->
+        <section class="cv-card">
+            <h2>tentang saya</h2>
+            <p>saya adalah siswa SMK jurusan teknik informatika pemograman (TIP) yang berfokus pada pengembangan
+                teknologi digital. mempelajari hal baru dan memecahkan masalah melalu beberapa rumus dan juga</p>
+        </section>
+
+        <!--kartu riwayat pendidikan-->
+        <section class="cv-card">
+            <h2>riwayat pendidikan</h2>
+            <p><strong>SMK strada jakarta utara</strong> - teknik informatika pemograman</p>
+        </section>
+
+        <!--bagian keahlian komputer-->
+        <section class="cv-card">
+            <h2>keahlian utama</h2>
+            <div class="skills-container">
+                <div class="skills-item">HTML5</div>
+                <div class="skills-item">CSS3 Layouting</div>
+                <div class="skills-item">Responsive design</div>
+                <div class="skills-item">git & github</div>
+            </div>
+        </section>
+    </div>
+    <!--tombol tohhle tema (memudahkan pengambilan screenshot tugas)-->
+    <div class="toggle-container">
+
+        <button class="btn-toggle" id="themeToggleBtn"> switch to dark mode</buttton>
+
+    </div>
+    
+        </button>
+    </div>
+</body>
+<script>
+<!-- JavaScript Ringan untuk Menjalankan Toggle Mode secara Manual -->
+    const btnToggle = document.getElementById('themeToggleBtn');
+    const body = document.body;
+    // Cek jika browser user aslinya menggunakan preferensi gelap
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    if (prefersDark) {
+        btnToggle.textContent = "Switch to Light Mode";
+    }
+    btnToggle.addEventListener('click', () => {
+        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            body.classList.toggle('light-theme');
+            if (body.classList.contains('light-theme')) {
+                btnToggle.textContent = "Switch to Dark Mode";
+            } else {
+                btnToggle.textContent = "Switch to Light Mode";
+            }
+        } else {
+            body.classList.toggle('dark-theme');
+            if (body.classList.contains('dark-theme')) {
+                btnToggle.textContent = "Switch to Light Mode";
+            } else {
+                btnToggle.textContent = "Switch to Dark Mode";
+            }
+        }
+    });
+
+</script>
+
+</html>

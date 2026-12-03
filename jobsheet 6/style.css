@@ -1,0 +1,23 @@
+/* Mode Gelap Utama */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f3f5;
+}
+
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode .card,
+body.dark-mode .form-control {
+  background-color: #1e1e1e;
+  color: #f1f3f5;
+  border-color: #343a40;
+}
+
+body.dark-mode section.bg-body-tertiary,
+body.dark-mode footer.bg-body-tertiary {
+  background-color: #181818 !important;
+}
+
+body.dark-mode .text-muted {
+  color: #adb5bd !important;
+}
